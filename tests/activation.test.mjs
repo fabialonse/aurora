@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 const html=await readFile(new URL("../index.html",import.meta.url),"utf8");
 let script=html.match(/<script>([\s\S]*)<\/script>/)[1];
 new Function(script);
-script=script.slice(script.indexOf("try {")+5,script.lastIndexOf('render();if("serviceWorker"'));
+script=script.slice(script.indexOf("try {")+5,script.lastIndexOf('render();loadBundledCatalog();if("serviceWorker"'));
 const checks=`
 paint=()=>{};renderActivation=()=>{};render=()=>{};requestWake=()=>{};releaseWake=()=>{};let pulses=0,ends=0;pulse=(end=false)=>end?ends++:pulses++;let checks=[];
 function check(ok,msg){if(!ok)throw Error(msg);checks.push(msg)}
