@@ -1,5 +1,5 @@
 # AURORA UP — Sacred Codes Activator
-V0.1.0 · Eleva tu interior.
+V0.1.2 · Eleva tu interior.
 
 Aplicación web local-first en español. El contador, audio, favoritos, listas e historial se ejecutan en el navegador. No necesita cuentas ni base de datos externa. El sitio está publicado sin inicio de sesión; los datos personales se conservan localmente en el navegador.
 
@@ -22,3 +22,6 @@ Worker: aurora-up. URL: https://aurora-up.f-tapia70.workers.dev. Acceso sin cont
 
 ## QA
 La sintaxis del JavaScript se verificó y se ejecutaron 13 comprobaciones del motor mediante un reloj simulado: las seis velocidades, pausa y reanudación, cambio de velocidad, modo manual, cierre de 3 s, cola y cancelación. El sonido se prueba como evento lógico, no como reproducción acústica. Pendiente: pruebas visuales y de audio en Safari iOS y Android reales, instalación PWA, accesibilidad, almacenamiento y revisión documental integral. No se garantiza ausencia absoluta de errores.
+
+## Iconografía
+Mándala cristalino original vectorial, PNG 180×180 para iOS y 192×192 / 512×512 para instalación PWA. La actualización del icono en iOS puede requerir volver a añadir el sitio a la pantalla de inicio.
