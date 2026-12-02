@@ -1,5 +1,5 @@
 # AURORA UP — Sacred Codes Activator
-V0.2.0 · Eleva tu interior.
+V0.2.1 · Eleva tu interior.
 
 Aplicación web local-first en español. El contador, audio, favoritos, listas e historial se ejecutan en el navegador. No necesita cuentas ni base de datos externa. El sitio está publicado sin inicio de sesión; los datos personales se conservan localmente en el navegador.
 
