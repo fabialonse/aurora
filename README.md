@@ -1,7 +1,7 @@
 # AURORA UP — Sacred Codes Activator
 V0.1.0 · Eleva tu interior.
 
-Aplicación web local-first en español. El contador, audio, favoritos, listas e historial se ejecutan en el navegador. No necesita cuentas ni base de datos externa. El entorno de vista previa Cloudflare tiene una compuerta de acceso separada de la aplicación.
+Aplicación web local-first en español. El contador, audio, favoritos, listas e historial se ejecutan en el navegador. No necesita cuentas ni base de datos externa. El sitio está publicado sin inicio de sesión; los datos personales se conservan localmente en el navegador.
 
 ## Desarrollo local
 ```sh
@@ -17,8 +17,8 @@ El repositorio es público; no contiene el PDF ni su catálogo extraído complet
 ## Funcionalidad
 Explorar categorías, búsqueda, favoritos, listas ordenables con flechas, colas, contador automático/manual de 45 repeticiones, seis velocidades, cierre de tres segundos, pulsos sintetizados, configuración, historial y respaldo JSON. Los datos se conservan en localStorage del navegador; pueden perderse si el usuario elimina los datos del sitio.
 
-## Vista privada Cloudflare
-Worker: aurora-up. El código requiere una variable secreta AURORA_PREVIEW_PASSWORD. Sin ella responde 403. Configurar desde Cloudflare → Workers & Pages → aurora-up → Settings → Variables and Secrets → Add → Secret. Elegir un código largo y privado; no escribirlo en el repositorio. Luego habilitar la ruta workers.dev si se desea acceder a la pantalla de inicio protegida. No habilitar URL de preview adicionales. La contraseña es una compuerta temporal, no una solución de autenticación comercial.
- 
+## Despliegue público Cloudflare
+Worker: aurora-up. URL: https://aurora-up.f-tapia70.workers.dev. Acceso sin contraseña. Las URL de preview adicionales permanecen deshabilitadas. El catálogo completo no se distribuye desde el servidor.
+
 ## QA
 La sintaxis del JavaScript se verificó y se ejecutaron 13 comprobaciones del motor mediante un reloj simulado: las seis velocidades, pausa y reanudación, cambio de velocidad, modo manual, cierre de 3 s, cola y cancelación. El sonido se prueba como evento lógico, no como reproducción acústica. Pendiente: pruebas visuales y de audio en Safari iOS y Android reales, instalación PWA, accesibilidad, almacenamiento y revisión documental integral. No se garantiza ausencia absoluta de errores.
